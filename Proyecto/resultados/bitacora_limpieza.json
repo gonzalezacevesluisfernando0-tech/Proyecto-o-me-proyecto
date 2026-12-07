@@ -1,0 +1,22 @@
+{
+  "filas_entrada": 2089,
+  "duplicados_eliminados": 0,
+  "nombres_corregidos": 0,
+  "outliers_esperanza_vida_conservados": 20,
+  "nulos_por_columna": {
+    "Country name": 0,
+    "Year": 0,
+    "Life Ladder": 0,
+    "Log GDP per capita": 27,
+    "Social support": 13,
+    "Healthy life expectancy at birth": 58,
+    "Freedom to make life choices": 32,
+    "Generosity": 80,
+    "Perceptions of corruption": 113,
+    "Positive affect": 24,
+    "Negative affect": 16,
+    "Confidence in national government": 216
+  },
+  "nulos_imputados": 0,
+  "filas_salida": 2089
+}
