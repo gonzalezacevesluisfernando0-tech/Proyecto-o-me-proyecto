@@ -1,8 +1,11 @@
 {
-  "filas_entrada": 2089,
-  "duplicados_eliminados": 0,
-  "nombres_corregidos": 0,
-  "outliers_esperanza_vida_conservados": 20,
+  "filas": 2089,
+  "columnas": 12,
+  "paises": 166,
+  "anio_minimo": 2005,
+  "anio_maximo": 2021,
+  "duplicados_completos": 0,
+  "duplicados_pais_anio": 0,
   "nulos_por_columna": {
     "Country name": 0,
     "Year": 0,
@@ -16,7 +19,5 @@
     "Positive affect": 24,
     "Negative affect": 16,
     "Confidence in national government": 216
-  },
-  "nulos_imputados": 0,
-  "filas_salida": 2089
+  }
 }

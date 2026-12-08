@@ -1,0 +1,136 @@
+{
+  "filas_iniciales": 2089,
+  "filas_finales": 2089,
+  "duplicados_completos_detectados": 0,
+  "duplicados_pais_anio_detectados": 0,
+  "filas_eliminadas_por_duplicado_completo": 0,
+  "valores_nulos_conservados": {
+    "Country name": 0,
+    "Year": 0,
+    "Life Ladder": 0,
+    "Log GDP per capita": 27,
+    "Social support": 13,
+    "Healthy life expectancy at birth": 58,
+    "Freedom to make life choices": 32,
+    "Generosity": 80,
+    "Perceptions of corruption": 113,
+    "Positive affect": 24,
+    "Negative affect": 16,
+    "Confidence in national government": 216
+  },
+  "decision_nulos": "Se conservan; cada análisis utiliza las observaciones disponibles para sus variables.",
+  "analisis_outliers_iqr": {
+    "variable": "Healthy life expectancy at birth",
+    "q1": 58.96500015,
+    "q3": 68.362499235,
+    "iqr": 9.397499085,
+    "factor": 1.5,
+    "limite_inferior": 44.868751522500006,
+    "limite_superior": 82.4587478625,
+    "cantidad_fuera": 20,
+    "registros_identificados": [
+      {
+        "pais": "Haiti",
+        "anio": 2006,
+        "valor": 6.71999979
+      },
+      {
+        "pais": "Haiti",
+        "anio": 2008,
+        "valor": 17.36000061
+      },
+      {
+        "pais": "Haiti",
+        "anio": 2010,
+        "valor": 28.0
+      },
+      {
+        "pais": "Haiti",
+        "anio": 2011,
+        "valor": 33.31999969
+      },
+      {
+        "pais": "Haiti",
+        "anio": 2012,
+        "valor": 38.63999939
+      },
+      {
+        "pais": "Zimbabwe",
+        "anio": 2006,
+        "valor": 40.40000153
+      },
+      {
+        "pais": "Eswatini",
+        "anio": 2011,
+        "valor": 40.80829239
+      },
+      {
+        "pais": "Central African Republic",
+        "anio": 2007,
+        "valor": 41.47999954
+      },
+      {
+        "pais": "Lesotho",
+        "anio": 2011,
+        "valor": 41.52000046
+      },
+      {
+        "pais": "Zimbabwe",
+        "anio": 2007,
+        "valor": 41.59999847
+      },
+      {
+        "pais": "Lesotho",
+        "anio": 2016,
+        "valor": 42.25
+      },
+      {
+        "pais": "Central African Republic",
+        "anio": 2010,
+        "valor": 42.5
+      },
+      {
+        "pais": "Zimbabwe",
+        "anio": 2008,
+        "valor": 42.79999924
+      },
+      {
+        "pais": "Central African Republic",
+        "anio": 2011,
+        "valor": 42.84000015
+      },
+      {
+        "pais": "Lesotho",
+        "anio": 2017,
+        "valor": 42.90000153
+      },
+      {
+        "pais": "Haiti",
+        "anio": 2013,
+        "valor": 43.95999908
+      },
+      {
+        "pais": "Zimbabwe",
+        "anio": 2009,
+        "valor": 44.0
+      },
+      {
+        "pais": "Lesotho",
+        "anio": 2019,
+        "valor": 44.20000076
+      },
+      {
+        "pais": "Central African Republic",
+        "anio": 2016,
+        "valor": 44.75
+      },
+      {
+        "pais": "Mozambique",
+        "anio": 2006,
+        "valor": 44.81999969
+      }
+    ],
+    "decision": "Se conservan los valores atípicos. Se documentan para su revisión, sin eliminarlos ni modificarlos automáticamente."
+  },
+  "observacion_haiti": "Los registros de Haití identificados como atípicos ya aparecen en el CSV original. Se conservan y se marcan para verificación con la fuente de origen."
+}
